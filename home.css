@@ -1,0 +1,110 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BACKGROUND (connected with header) */
+html, body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(to bottom, #2563eb 0px, #e2e8f0 220px);
+    color: #0f172a;
+}
+
+/* MAIN BODY */
+body {
+    padding: 40px 60px;
+}
+
+/* TITLE */
+h1 {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 800;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+/* DESCRIPTION */
+p {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 20px;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #475569;
+}
+
+/* IMAGE SECTION */
+.images {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 25px auto;
+}
+
+.images img {
+    width: 290px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 14px;
+    transition: 0.35s;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* IMAGE HOVER */
+.images img:hover {
+    transform: translateY(-6px) scale(1.04);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+/* SECTION TITLE */
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* TABLE */
+.info-table {
+    width: 95%;
+    max-width: 1100px;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.1);
+}
+
+/* TABLE HEADER */
+.info-table th {
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    color: white;
+    padding: 16px;
+    font-size: 16px;
+}
+
+/* TABLE DATA */
+.info-table td {
+    padding: 14px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: center;
+    font-size: 15px;
+}
+
+/* STRIPES */
+.info-table tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+/* HOVER */
+.info-table tr:hover {
+    background: #e0f2fe;
+    transition: 0.2s;
+}
